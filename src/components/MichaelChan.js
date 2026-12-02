@@ -2,7 +2,7 @@ import React from "react";
 
 // Michael Chan
 // Social: @chantastic
-// Podcast: reactpodcast.com
+// Podcast: chantastic.fm
 // Discord: https://discord.gg/q9ZdBgP
 // Demo at: http://localhost:3000/michael-chan
 
